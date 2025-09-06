@@ -55,7 +55,7 @@ Connect with me:
 
 ## Little things about me
 
-- I’m currently working on ... for now is nothing hehe
+- I’m currently working on [Expanthree Web](https://github.com/MFathinHalim/Expanthree) :)
 
 - I’m currently learning **more things about Programming**
 
