@@ -3,7 +3,7 @@ An indie developer from Indonesia :D
 
 Create [Kamus Bahasa Rejang](https://kamusrejang.vercel.app/), A digital dictionary application that helps users understand and learn the Rejang language, one of the regional languages in Indonesia.
 
-Connect with me:
+**Connect with me:**
 
 <p align="left">
   <a href="https://www.facebook.com/profile.php?id=100085410154411" style="text-decoration: none !important" target="_blank">
@@ -69,12 +69,14 @@ Connect with me:
 1. [Kamus Bahasa Rejang](https://github.com/MFathinHalim/Kamus-Bahasa-Rejang), Rejang Langguage dictionary to help people learn and understanding the Rejang Langguage
 2. [rejangpedia](https://github.com/MFathinHalim/rejangpedia), The online enksiklopedia that everyone can contribute to it and share it to other people
 3. [Story Book](https://github.com/MFathinHalim/StoryBook), Online digital book to help student save their notes and access them anytime anywhere
+4. [Goresan](https://goresan.vercel.app/), a web-based platform designed specifically for digital creators and artists to share their work. Built with Next.js and MongoDB, the platform integrates artificial intelligence to keep the community safe through automatic detection of sensitive content and AI-powered image classification.
 
 ## Random things i made
 1. [Haruka Doesn't Like Carrot ](https://github.com/MFathinHalim/Haruka-Not-Like-Carrot), a random game i made for learning Pyxel
-2. [Yunation Fanpage](https://github.com/MFathinHalim/Yunation), i made this website because i like yunayu content + i want to learning how to design a cute website
+2. [Yunation Fanpage](https://yunation.vercel.app), i made this website because i like yunayu content + i want to learning how to design a cute website
 3. [NggaBaik](https://github.com/MFathinHalim/NggaBaik), This extension is for parent that worried their kids access some website they shouldn't.
-4. [Mahiru is Fathin's Wife](https://mahiru-istri-fathin.glitch.me/) is a fanpage of Mahiru Shiina from Angel Next Door Spoils Me Rotten. I love her so much and i want to learn how to use grid design. So.. win win situation
+4. [Mahiru is Fathin's Wife](https://mahirushiina.vercel.app/) is a fanpage of Mahiru Shiina from Angel Next Door Spoils Me Rotten. I love her so much and i want to learn how to use grid design. So.. win win situation
+5. [Ishimi Yokoyama is Fathin's Wife](https://ishimiyokoyama.vercel.app) is a fanpage of Ishimi Yokoyama, an Original Character by @_03bara on X. I love her so much
 
 <h2 align="center">Thanks For Coming!</h2>
 <p>
