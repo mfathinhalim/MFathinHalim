@@ -80,6 +80,6 @@ Create [Kamus Bahasa Rejang](https://kamusrejang.vercel.app/), A digital diction
 
 <h2 align="center">Thanks For Coming!</h2>
 <p>
-  <img src="https://media1.tenor.com/m/wilYo_7wGKYAAAAd/new-game-ahagon-umiko-programming.gif" style="height: 150px; object-fit: cover; " alt="biar imut niru dari dannofficial" />
-  <img src="https://i.pinimg.com/originals/6a/38/26/6a3826445f169ce496fcb21603da17e5.gif" style="height: 150px; object-fit: cover;" alt="biar imut niru dari dannofficial" />
+  <img src="https://media1.tenor.com/m/wilYo_7wGKYAAAAd/new-game-ahagon-umiko-programming.gif" style="height: 100px; object-fit: cover; " alt="biar imut niru dari dannofficial" />
+  <img src="https://i.pinimg.com/originals/6a/38/26/6a3826445f169ce496fcb21603da17e5.gif" style="height: 100px; object-fit: cover;" alt="biar imut niru dari dannofficial" />
 </p>
