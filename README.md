@@ -1,5 +1,5 @@
 ## I'm M.Fathin Halim
-An indie developer from Indonesia :D
+An indie developer from Indonesia, Recipients of the Anugerah Kebudayaan Indonesia 2026
 
 Create [Kamus Bahasa Rejang](https://kamusrejang.vercel.app/), A digital dictionary application that helps users understand and learn the Rejang language, one of the regional languages in Indonesia.
 
